@@ -27,4 +27,8 @@ MoviesBase() - створює екземпляр класу, присвоює з
 Функція get_companies() буде створювати і видавати список всіх компаній-виробників, який буде встановлений як ключі в словнику за ключем production_companies у кожному фільмі нашого атрибуту movies_dict.
 Функція set_companies згодом заповнювати пусті комірки з раніше присвоєним значенням None інформацією про акції компаній - виробників.
 
+===Діаграма класу для реалізації необхідної структури даних===
 [MoviesFull.pdf](https://github.com/yarynamur/course_work_1/files/3100368/MoviesFull.pdf)
+
+===Діаграма класу для реалізації абстрактного типу даних===
+[MoviesBase.pdf](https://github.com/yarynamur/course_work_1/files/3100530/MoviesBase.pdf)
