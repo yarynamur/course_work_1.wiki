@@ -27,7 +27,6 @@
 
 '''Результати обчислювальних експериментів'''
 
-
 Результатами обчислень нашої програми є графіки:
 *Акції компаній - ВВП США
 Графік включає в себе криву, яка відповідає за акції вибраної юзером компанії (Metro-Goldwyn-Mayer,Disney,Time Warner (Warner Brother and others) ,20th Century Fox ,Universal Pictures ,Lion’s Gate Films,Netflix ,HBO) та криву, що позначає ріст ВВП США з 1947 року по 2018.
